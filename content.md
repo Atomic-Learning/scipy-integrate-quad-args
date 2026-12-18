@@ -8,9 +8,9 @@ In this example, we want to integrate a series of quadratic functions of the for
 
 $$f(x) = ax^{2} + bx + c$$
 
-with respect to the variable $x$, with $a$, $b$ and $c$ being constants in each integration.
+The integration will be carried out with respect to the variable $x$, with $a$, $b$ and $c$ being constants in each integration.
 
-We can achieve this by defining a common functions that takes $x$, $a$, $b$ and $c$ as arguments and returns the value of the quadratic function for those parameters. We can then pass this function to `scipy.integrate.quad()`{.python}, using the `args`{.python} parameter to provide the values of $a$, $b$ and $c$ for each integration.
+We can achieve this by defining a common function that takes $x$, $a$, $b$ and $c$ as arguments and returns the value of the quadratic function for those parameters. We can then pass this function to `scipy.integrate.quad()`{.python}, using the `args`{.python} parameter to provide the values of $a$, $b$ and $c$ for each integration.
 
 
 ```py-cell
