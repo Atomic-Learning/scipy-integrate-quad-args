@@ -1,22 +1,22 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "SciPy: The args Argument of scipy.integrate.quad()",
+    "slug": "scipy-integrate-quad-args",
+    "description": "How the args argument of scipy.integrate.quad() can be used to pass arguments to the function being integrated.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "python",
+        "scipy"
     ],
-    "duration": 0,
+    "duration": 4,
     "prerequisites": [
-        "",
-        ""
+        "scipy-integrate-quad",
+        "python-keyword-and-default-arguments",
+        "python-tuples"
     ],
     "related": [
-        "",
-        ""
+        "python-lists-introduction",
+        "numpy-arrays"
     ]
 }
