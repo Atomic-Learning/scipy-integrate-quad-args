@@ -18,5 +18,8 @@
     "related": [
         "python-lists-introduction",
         "numpy-arrays"
+    ],
+    "python_packages": [
+        "scipy"
     ]
 }
